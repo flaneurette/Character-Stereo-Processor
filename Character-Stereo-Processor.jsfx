@@ -4,13 +4,13 @@ slider1:100<0,200,1>Width (%)
 slider2:120<20,500,1>Bass Safety Freq (Hz)
 slider3:0<0,1,1{Off,On}>Mono-Safe Bass
 slider4:1<0,1,1{Off,On}>Haas Mode
-slider5:36<0,100,0.1>Haas Delay (ms)
+slider5:26<0,100,0.1>Haas Delay (ms)
 slider6:0<0,1,1{Off,On}>Physical character modeling
 slider7:10000<20,20000,1>Low Pass Cutoff (Hz)
 slider8:0<0,1,0.01>Reverb Dry to Wet Mix
-slider9:2.0<0.1,10,0.1>Reverb Decay Time (s)
-slider10:0.7<0,1,0.01>Reverb Damping
-slider11:0.5<0,1,0.01>Reverb Size
+slider9:0<0.1,10,0.1>Reverb Decay Time (s)
+slider10:0<0,1,0.01>Reverb Damping
+slider11:0<0,1,0.01>Reverb Size
 
 @init
 // Haas delay buffer
